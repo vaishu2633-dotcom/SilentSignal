@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- CENTER TITLE IN A BOX -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Emergency Details"
+            android:textAlignment="center"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bg_rounded_blue"
+            android:elevation="4dp" />
+
+        <!-- HIGH ALERT BUTTON -->
+        <Button
+            android:id="@+id/btnHighAlert"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🚨 HIGH ALERT"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/bg_rounded_red"
+            android:elevation="4dp" />
+
+        <!-- COUNTDOWN TEXT -->
+        <TextView
+            android:id="@+id/tvCountdown"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Auto proceeding in 10s..."
+            android:textAlignment="center"
+            android:textColor="#D32F2F"
+            android:textSize="16sp"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tap HIGH ALERT if you don’t have time.\nNo details required."
+            android:textAlignment="center"
+            android:textSize="13sp"
+            android:textColor="#757575"
+            android:layout_marginBottom="28dp" />
+
+        <!-- OPTIONAL SECTION -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Optional Details (if safe)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#37474F"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Spinner for options -->
+        <Spinner
+            android:id="@+id/spinnerOptions"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_rounded_spinner"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Description box -->
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:hint="Describe briefly or use voice 🎤 (optional)"
+            android:background="@drawable/bg_rounded_edittext"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="20dp" />
+
+        <!-- PROCEED BUTTON -->
+        <Button
+            android:id="@+id/btnProceed"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Proceed"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_rounded_blue"
+            android:elevation="4dp"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+</ScrollView>
